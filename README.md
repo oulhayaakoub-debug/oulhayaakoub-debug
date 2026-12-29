@@ -56,7 +56,7 @@ Data Science | Artificial Intelligence | AI Automation
 
 | Projet | Technologies / Domaine |
 |---|---|
-| STV-BEATS - Résumé automatique de textes | NLP, Deep Learning, Streamlit |
+| [STV-BEATS - Résumé automatique de textes](https://github.com/oulhayaakoub-debug/STV-BEATS) | NLP, Deep Learning, Streamlit - 11/11 tests réussis |
 | Analyse de sentiments | Python, NLP, Web Scraping |
 | Classification automatique des questions | SVM, Machine Learning, NLP |
 | Question Answering en arabe | Transformers, NLP |
